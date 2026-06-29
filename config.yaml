@@ -1,0 +1,14 @@
+cpanel:
+  ssh_user: root
+  pkgacct_path: /scripts/pkgacct
+
+staging:
+  path: /migration
+
+directadmin:
+  host: da.example.com
+  user: admin
+  pass: secret
+
+workers:
+  max_threads: 2
